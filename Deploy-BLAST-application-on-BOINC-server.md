@@ -22,3 +22,15 @@ wrapper_26014_x86_64-apple-darwin.zip|Mac OS 64bit
    2.	[“version.xml”](https://github.com/dummai/BoincBlastTest/blob/master/xml/version.xml) (file containing instructions for calling an application version for running on each platform OS. )
    3.	“wrapper_26015_windows_intelx86.exe” (wrapper program, download [here](http://boinc.berkeley.edu/trac/wiki/WrapperApp))
    4.	[“blastn_windows_intelx86_0.bat”](https://github.com/dummai/BoincBlastTest/blob/master/bat/blastn_windows_intelx86_0.bat) (target application including blastn and time record)
+
+4. Add application to [project.xml](https://github.com/dummai/BoincBlastTest/blob/master/xml/project.xml) by adding these lines to the end of file:
+   ```
+.
+.
+.   
+<app>
+<name>blastn</name>
+<user_friendly_name>blastn_apps</user_friendly_name>
+   </app>
+</boinc>
+   ```
