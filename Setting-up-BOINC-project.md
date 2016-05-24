@@ -24,11 +24,12 @@ $ cd ~/project/blast/html/ops
 $ htpasswd -c .htpasswd username
 (Replace your username in "username" And then, enter your new admin password)
    ```
+
 5. Then, Apache2 was setup to create a web server for the project and enable network communication between the server and clients using following command lines:
    ```
-$ cd ~/projects/blast/
-$ sudo cp blast.httpd.conf /etc/apache2/sites-available/
-$ sudo a2ensite blast.httpd.conf
-$ sudo /etc/init.d/apache2 reload
+   $ cd ~/projects/blast/
+   $ sudo cp blast.httpd.conf /etc/apache2/sites-available/
+   $ sudo a2ensite blast.httpd.conf
+   $ sudo /etc/init.d/apache2 reload
    ```
  * Replace `blast` and `blast.httpd.conf` with your project name.
