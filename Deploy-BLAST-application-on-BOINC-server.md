@@ -56,3 +56,9 @@ $ ./bin/update_version
   </daemons>
 </boinc>
    ```
+
+7. Restart the project with these command lines:
+   ``` 
+$ ./bin/start
+$ ./bin/stop
+   ```
