@@ -1,1 +1,0 @@
-<<[Back to Content](https://github.com/dummai/BoincBlastTest/wiki/Content)  [Next](https://github.com/dummai/BoincBlastTest/wiki/Setting-up-BOINC-project)>>
