@@ -5,3 +5,5 @@
  * First, “blastn” directory was created in “apps” directory. 
  * Next, “version number” directory (e.g. 1.0, 1.1, 2.0) for calling version of blastn application was created in “blastn” directory. 
  * Finally, “client platform” directory (e.g. “windows_intelx86” for Windows 32-bit) was created in “version number” directory for containing an application along with necessary files for a particular clients OS.
+
+2. The BOINC wrapper program is used for enabling a target application to work under the BOINC system. In addition to the application, the wrapper program requires a job description file in xml format to pass arguments and instructions to the target application. An appropriate wrapper must be selected for a particular client OS. Wrapper program can be downloaded from [here](http://boinc.berkeley.edu/trac/wiki/WrapperApp).
