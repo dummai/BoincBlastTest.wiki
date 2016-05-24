@@ -19,6 +19,8 @@ $ ./bin/stage_file --copy --gzip file_to_send
 
 4. Create WU using this command line:
    ```
-$ ./bin/create_work --appname blast --wu_name WU_01 --wu_template templates/blastn_wu --result_template templates/blastn_re –-target_nresults 1 -–min_quorum 1 query.fa hg38.nhr hg38.nin hg38.nsq blastn.exe
+$ ./bin/create_work --appname blast --wu_name WU_01 \
+--wu_template templates/blastn_wu --result_template templates/blastn_re\
+–-target_nresults 1 -–min_quorum 1 query.fa hg38.nhr hg38.nin hg38.nsq blastn.exe
    ```
  
