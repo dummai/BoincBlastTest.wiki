@@ -8,7 +8,7 @@
 
 2. The BOINC wrapper program is used for enabling a target application to work under the BOINC system. In addition to the application, the wrapper program requires a job description file in xml format to pass arguments and instructions to the target application. An appropriate wrapper must be selected for a particular client OS. Wrapper program can be downloaded from [here](http://boinc.berkeley.edu/trac/wiki/WrapperApp).
 
-|Wrapper program|Client OS|
+    |Wrapper program|Client OS|
 |---|---|
 wrapper_26015_windows_intelx86.zip|Microsoft windows 32bit
 wrapper_26015_windows_x86_64.zip|Microsoft windows 64bit
