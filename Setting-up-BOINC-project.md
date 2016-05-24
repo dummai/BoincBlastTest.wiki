@@ -34,5 +34,5 @@ $ htpasswd -c .htpasswd username
    ```
  * Replace `blast` and `blast.httpd.conf` with your project name.
 
-6. Checking project status by entering your project URL “http://111.11.111.123/blast” to the web browser and click “Server status.” If the project is set properly, a page similar to this will appear:
+6. Checking project status by entering your project URL `http://111.11.111.123/blast` to the web browser and click “Server status.” If the project is set properly, a page similar to this will appear:
 ![Picture1](https://github.com/dummai/BoincBlastTest/blob/master/picture/Picture1.png)
