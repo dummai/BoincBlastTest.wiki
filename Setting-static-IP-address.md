@@ -1,0 +1,1 @@
+#Setting static IP address
