@@ -32,6 +32,7 @@ wrapper_26014_x86_64-apple-darwin.zip|Mac OS 64bit
 <name>blastn</name>
 <user_friendly_name>blastn_apps</user_friendly_name>
    </app>
+
 </boinc>
    ```
 
@@ -39,4 +40,19 @@ wrapper_26014_x86_64-apple-darwin.zip|Mac OS 64bit
    ``` 
 $ ./bin/xadd
 $ ./bin/update_version
+   ```
+
+6. Add simple validator and assimilator to [config.xml](https://github.com/dummai/BoincBlastTest/blob/master/xml/config.xml) file by adding these lines at the end of the file:
+   ```
+.
+.
+.
+<daemon>
+      <cmd>sample_trivial_validator --app blast </cmd>
+    </daemon>
+<daemon>
+      <cmd>sample_assimilator --app blast </cmd>
+    </daemon>
+  </daemons>
+</boinc>
    ```
