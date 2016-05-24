@@ -34,3 +34,9 @@ wrapper_26014_x86_64-apple-darwin.zip|Mac OS 64bit
    </app>
 </boinc>
    ```
+
+5. Run these command lines to add application and update version:
+   ``` 
+$ ./bin/xadd
+$ ./bin/update_version
+   ```
