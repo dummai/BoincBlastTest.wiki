@@ -11,3 +11,4 @@ Modified from [BOINC Wiki](http://boinc.berkeley.edu/wiki/Choosing_and_joining_p
 4. Select "New user", and enter your email address and a password of your choosing.
 
 5. BOINC will open a web page that allows you to set other account data, such as name, country, and preferences.
+
