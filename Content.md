@@ -4,3 +4,4 @@
 2. [Setting up BOINC server](https://github.com/dummai/BoincBlastTest/wiki/Setting-up-BOINC-server)
 3. [Setting up BOINC project](https://github.com/dummai/BoincBlastTest/wiki/Setting-up-BOINC-project)
 4. [Deploy BLAST application on BOINC server](https://github.com/dummai/BoincBlastTest/wiki/Deploy-BLAST-application-on-BOINC-server)
+5. [Stage input files and create workunits (WUs)](https://github.com/dummai/BoincBlastTest/wiki/Stage-input-files-and-create-workunits-(WUs))
