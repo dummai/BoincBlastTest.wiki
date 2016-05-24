@@ -10,4 +10,4 @@
 
 4. Start the VM in VirtualBox. Use username 'boincadm' and password 'boincadmpw' to login (change password as soon as possible).
 
-5. 
+5. Setting IP address as 'static' is recommended if the server is needed to be disconnected and reconnected regularly. Otherwise, the IP address of the server might be changed, and the project must be recreated. Instructions of setting 'static' IP address is [here](https://github.com/dummai/BoincBlastTest/wiki/Setting-static-IP-address).
