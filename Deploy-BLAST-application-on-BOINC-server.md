@@ -18,7 +18,7 @@ wrapper_26014_i686-apple-darwin.zip|Mac OS 32bit
 wrapper_26014_x86_64-apple-darwin.zip|Mac OS 64bit
 
 3. In this example, we will create directories of 'blast' for Windows 32-bit clients. Thus, the following files were included in a directory “windows_intelx86” 
-   1.	[“blastn_job_1.0.xml” (job description file)](https://github.com/dummai/BoincBlastTest/blob/master/xml/job.xml) 
-   2.	“version.xml” (file containing instructions for calling an application version for running on each platform OS. )
+   1.	[“blastn_job_1.0.xml”](https://github.com/dummai/BoincBlastTest/blob/master/xml/job.xml) (job description file)
+   2.	[“version.xml”](https://github.com/dummai/BoincBlastTest/blob/master/xml/version.xml) (file containing instructions for calling an application version for running on each platform OS. )
    3.	“wrapper_26015_windows_intelx86.exe” (wrapper program)
    4.	“blastn_windows_intelx86_0.bat” (target application)
