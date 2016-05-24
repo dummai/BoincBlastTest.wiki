@@ -6,7 +6,7 @@
  * Next, “version number” directory (e.g. 1.0, 1.1, 2.0) for calling version of blastn application was created in “blastn” directory. 
  * Finally, “client platform” directory (e.g. “windows_intelx86” for Windows 32-bit) was created in “version number” directory for containing an application along with necessary files for a particular clients OS.
 
-2. The BOINC wrapper program is used for enabling a target application to work under the BOINC system. In addition to the application, the wrapper program requires a job description file in xml format to pass arguments and instructions to the target application. An appropriate wrapper must be selected for a particular client OS. Wrapper program can be downloaded from [here](http://boinc.berkeley.edu/trac/wiki/WrapperApp).
+2. The BOINC wrapper program is used for enabling a target application to work under the BOINC system. In addition to the application, the wrapper program requires a job description file in xml format to pass arguments and instructions to the target application. An appropriate wrapper must be selected for a particular client OS (see a table below). Wrapper program can be downloaded from [here](http://boinc.berkeley.edu/trac/wiki/WrapperApp).
 
     |Wrapper program|Client OS|
 |---|---|
@@ -17,3 +17,8 @@ wrapper_26014_x86_64-pc-linux-gnu|Linux GNU 64bit
 wrapper_26014_i686-apple-darwin.zip|Mac OS 32bit
 wrapper_26014_x86_64-apple-darwin.zip|Mac OS 64bit
 
+3. In this example, we will create directories of 'blast' for Windows 32-bit clients. Thus, the following files were included in a directory “windows_intelx86” 
+   1.	[“blastn_job_1.0.xml” (job description file)](https://github.com/dummai/BoincBlastTest/blob/master/xml/job.xml) 
+   2.	“version.xml” (file containing instructions for calling an application version for running on each platform OS. )
+   3.	“wrapper_26015_windows_intelx86.exe” (wrapper program)
+   4.	“blastn_windows_intelx86_0.bat” (target application)
