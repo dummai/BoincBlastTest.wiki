@@ -1,5 +1,9 @@
 # Stage input files and create workunits (WUs)
 
 0. Input files must be prepared to be packaged into WUs.
-   * In this example, we used a file of [whole genome sequecing data](ftp://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/data/NA12878/NIST_NA12878_HG001_HiSeq_300x/131219_D00360_005_BH814YADXX/Project_RM8398/Sample_U0a/U0a_CGATGT_L001_R1_001.fastq.gz)
+   * In this example, we used a file of [whole genome sequencing data](ftp://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/data/NA12878/NIST_NA12878_HG001_HiSeq_300x/131219_D00360_005_BH814YADXX/Project_RM8398/Sample_U0a/U0a_CGATGT_L001_R1_001.fastq.gz)
    * The file was split into smaller chunks using this [Python script](https://github.com/biopython/biopython.github.io/blob/master/wiki/Split_large_file.md).
+
+1. Create WU template ([example](https://github.com/dummai/BoincBlastTest/blob/master/xml/blastn_wu)) for letting BOINC server know how to package input files and applications into a WU.  More information about WU template is [here](https://boinc.berkeley.edu/trac/wiki/JobTemplates).
+
+2. Create result template ([example](https://github.com/dummai/BoincBlastTest/blob/master/xml/blastn_re)) for letting BOINC client know how to return output files. More information about WU template is [here](https://boinc.berkeley.edu/trac/wiki/JobTemplates).
