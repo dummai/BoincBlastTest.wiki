@@ -13,4 +13,7 @@
 $ ./bin/stage_file --copy --gzip file_to_send
    ```
    * `--copy` = Do not delete the original file from the server.
-   * `--gzip` = Compress the file (gzip format) before sending out. This might reduce data transfer time. 
+   * `--gzip` = Compress the file (gzip format) before sending out. This might reduce data transfer time.
+   * All files listed in WU template (i.e. files that must be packaged in WU) must be staged.
+   * If a lot of files need to be staged, a bash file generated manually or by script ([example Python script](https://github.com/dummai/BoincBlastTest/blob/master/PyScripts/stage_file.py)) could be run to stage input files in batch. (Note that `chmod` command will be need to allow bash file execution.)
+ 
