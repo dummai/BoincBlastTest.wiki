@@ -16,4 +16,9 @@ $ ./bin/stage_file --copy --gzip file_to_send
    * `--gzip` = Compress the file (gzip format) before sending out. This might reduce data transfer time.
    * All files listed in WU template (i.e. files that must be packaged in WU) must be staged.
    * If a lot of files need to be staged, a bash file generated manually or by script ([example Python script](https://github.com/dummai/BoincBlastTest/blob/master/PyScripts/stage_file.py)) could be run to stage input files in batch. (Note that `chmod` command will be need to allow bash file execution.)
+
+4. Create WU using this command line:
+   ```
+$ ./bin/create_work --appname blast --wu_name WU_01 --wu_template templates/blastn_wu --result_template templates/blastn_re –-target_nresults 1 -–min_quorum 1 query.fa hg38.nhr hg38.nin hg38.nsq blastn.exe
+   ```
  
