@@ -7,3 +7,10 @@
 1. Create WU template ([example](https://github.com/dummai/BoincBlastTest/blob/master/xml/blastn_wu)) for letting BOINC server know how to package input files and applications into a WU.  More information about WU template is [here](https://boinc.berkeley.edu/trac/wiki/JobTemplates).
 
 2. Create result template ([example](https://github.com/dummai/BoincBlastTest/blob/master/xml/blastn_re)) for letting BOINC client know how to return output files. More information about WU template is [here](https://boinc.berkeley.edu/trac/wiki/JobTemplates).
+
+3. Stage file using this command line:
+   ```
+$ ./bin/stage_file --copy --gzip file_to_send
+   ```
+   * `--copy` = Do not delete the original file from the server.
+   * `--gzip` = Compress the file (gzip format) before sending out. This might reduce data transfer time. 
