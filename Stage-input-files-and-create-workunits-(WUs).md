@@ -26,6 +26,7 @@ $ ./bin/create_work --appname blast --wu_name WU_01 \
    * `--app_name` for calling an application to be used with the WU.
    * `--wu_name`  to assign a unique ID for the WU used by BOINC for tracking the WU. 
    * `--wu_template` and `--result_template` for calling appropriate workunit template and result template, respectively     
-   * __Optional__ “--target_nresults 1” and “--min_quorum 1” are for turning validation by homogenous redundancy off, especially in grid computing setup, since all client machines can be trusted.
-    * If a lot of WUs need to be created, a bash file generated manually or by script ([example Python script](https://github.com/dummai/BoincBlastTest/blob/master/PyScripts/creat_work.py)) could be run to create WUs in batch. (Note that `chmod` command will be need to allow bash file execution.)
+   * __Optional__ `--target_nresults 1` and `--min_quorum 1` are for turning validation by homogenous redundancy off, especially in grid computing setup, since all client machines can be trusted.
+   * Names of input files including a query, a database and an application indicated in the ‘we_template’ were added to the end of the command line. 
+   * If a lot of WUs need to be created, a bash file generated manually or by script ([example Python script](https://github.com/dummai/BoincBlastTest/blob/master/PyScripts/creat_work.py)) could be run to create WUs in batch. (Note that `chmod` command will be need to allow bash file execution.)
  
